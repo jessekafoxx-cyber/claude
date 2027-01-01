@@ -49,3 +49,7 @@ Busy owner at work -> asks "Can you make me a website?" -> site appears on the p
 
 ## Look that works (paused-footage recipe)
 Ask for a paused video frame: motion blur on a moving hand, caught mid-word, large dark shoulder in front, hard backlight with face slightly dark, loose framing, slight video softness. See photo_prompt.txt at commit "Add paused-footage daycare frame". User approval pending.
+
+## Hygiene and realism
+Food businesses: no phones, cables or pens on work surfaces. Check each photo for things a real owner would never do.
+Lighting that passed: flat overhead LED, neutral color, plain working kitchen (refs/Image1_store.png).
