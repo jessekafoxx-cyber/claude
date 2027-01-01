@@ -20,3 +20,6 @@
 
 - https://www.ispot.tv/ad/g9ub/rocket-mortgage-credit-card-debt-sleepless-nights
   - 30s, one bedroom: the worry appears as phone alerts floating over him, then the fix on the phone, then a child in the doorway as a closing joke.
+
+- https://www.ispot.tv/ad/SLPO/verizon-business-small-business-days-pattys-diner-commentator
+  - 30s: a sports commentator in a booth calls the rush in a packed diner like a game; offer listed on screen as a short stacked checklist.
