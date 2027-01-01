@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """python3 run.py photo  -> makes the store photo in refs/
+   python3 run.py board  -> makes the storyboard sheet in storyboard/
    python3 run.py clip1  -> renders the 7s Muse clip to output/
 Needs APIMART_API_KEY set in your terminal. No packages to install."""
 import base64, json, os, sys, time, urllib.error, urllib.request, uuid
@@ -51,12 +52,14 @@ def ref(n):
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
-    if cmd not in ("photo", "clip1"): sys.exit(__doc__)
+    if cmd not in ("photo", "clip1", "board"): sys.exit(__doc__)
     if not os.environ.get("APIMART_API_KEY"): sys.exit("Set APIMART_API_KEY in your terminal first.")
     OUT.mkdir(exist_ok=True); REFS.mkdir(exist_ok=True)
     if cmd == "photo":
         if list(REFS.glob("Image1_*")): sys.exit("Image1 is already in refs/. Delete it to make a new one.")
         run("photo", "/v1/images/generations", {"model": "muse-image-2-ext", "prompt": (HERE / "photo_prompt.txt").read_text().strip(), "aspect_ratio": "9:16", "resolution": "2K", "n": 1}, "images", REFS / "Image1_store.png", 600)
+    elif cmd == "board":
+        run("board", "/v1/images/generations", {"model": "muse-image-2-ext", "prompt": (HERE / "storyboard" / "board_prompt.txt").read_text().strip(), "aspect_ratio": "3:4", "resolution": "2K", "n": 1}, "images", HERE / "storyboard" / "board.png", 600)
     else:
         body = {"model": "muse-video-2-ext", "prompt": (HERE / "clip1_prompt.txt").read_text().strip(), "image_urls": [ref(1)],
                 "generation_type": "reference", "aspect_ratio": "9:16", "duration": 7, "resolution": "720p", "n": 1}
