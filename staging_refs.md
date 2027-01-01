@@ -8,3 +8,6 @@
 - Ice fishing (15s): still wide shot, waist-up shot, phone close-up, wide shot with tagline.
 - Inflatable (15s): low close shot with big objects in front of him, pull back to show the whole snowman, phone close-up, wide with tagline.
 - One big readable shape per scene (hut, snowman, sheet), with space around it.
+
+- https://www.ispot.tv/ad/SkEG/jpmorgan-chase-sapphire-reserve-remarkably-rewarding-italy
+  - 30s montage: wide place shots, people framed in doorways and windows, foreground objects, repeated close-ups of the card on a surface.
