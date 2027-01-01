@@ -46,3 +46,6 @@ Busy owner at work -> asks "Can you make me a website?" -> site appears on the p
 
 - https://www.ispot.tv/ad/gPoN/shopify-life-on-shopify
   - 30s: opens and closes on the same maker; shows life after launch (orders, packing, delighted customer). Colored lamps in frame against teal shadows. End card: one line plus "Start for free".
+
+## Look that works (paused-footage recipe)
+Ask for a paused video frame: motion blur on a moving hand, caught mid-word, large dark shoulder in front, hard backlight with face slightly dark, loose framing, slight video softness. See photo_prompt.txt at commit "Add paused-footage daycare frame". User approval pending.
