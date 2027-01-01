@@ -29,11 +29,17 @@ Ads for free websites for all businesses, staged like these commercials but look
 
 ## Realism recipe (from still frames)
 - Caught mid-action, mid-word. Imperfect face, not posing.
-- Plain daylight or the room's own lights. No added glow.
+- Cinematic realism: real-source light (window, sunset, screen), film color, soft background.
 - Worn, layered work clothes. Visible skin texture, sweat or red nose.
 - A real place with clutter, and something partly blocking the foreground.
 - Other people busy with their own tasks, some with backs to the camera.
 - A physical problem that fits the trade.
-- Keep the phone-photo look, not the commercials' color grade or blurred background.
+- Look like the commercials, not like a phone snapshot.
 - Text and end card are added in editing.
 - Invented people are characters, not customers: no testimonial claims or "owner of" name captions.
+
+- https://www.ispot.tv/ad/S1PV/shopify-entrepreneurship-everywhere
+  - 30s concept: several owners with an idea, each types a plain request, the thing gets built, customers show up. Warm film look, close faces, night desk lit by a screen.
+
+## Concept for the free website series
+Busy owner at work -> asks "Can you make me a website?" -> site appears on the phone -> the phone rings or a customer shows up. End card: "Free websites for any business."
