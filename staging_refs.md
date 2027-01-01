@@ -14,3 +14,6 @@
 
 - https://www.ispot.tv/ad/SVfS/jpmorgan-chase-ink-business-cash-back-story-community-gardens
   - 15s business story: real owners named on screen, work shown step by step (rooftop, supply warehouse, install), result seen from above at night.
+
+- https://www.ispot.tv/ad/gPlg/chase-ink-business-a-cash-back-story-sam-marino
+  - 30s owner story: camera follows him from behind onto the job, crew working around him, cuts between job site and evening party, matching shapes across cuts (auger, corkscrew).
