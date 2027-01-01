@@ -17,3 +17,6 @@
 
 - https://www.ispot.tv/ad/gPlg/chase-ink-business-a-cash-back-story-sam-marino
   - 30s owner story: camera follows him from behind onto the job, crew working around him, cuts between job site and evening party, matching shapes across cuts (auger, corkscrew).
+
+- https://www.ispot.tv/ad/g9ub/rocket-mortgage-credit-card-debt-sleepless-nights
+  - 30s, one bedroom: the worry appears as phone alerts floating over him, then the fix on the phone, then a child in the doorway as a closing joke.
