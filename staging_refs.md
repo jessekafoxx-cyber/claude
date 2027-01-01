@@ -43,3 +43,6 @@ Ads for free websites for all businesses, staged like these commercials but look
 
 ## Concept for the free website series
 Busy owner at work -> asks "Can you make me a website?" -> site appears on the phone -> the phone rings or a customer shows up. End card: "Free websites for any business."
+
+- https://www.ispot.tv/ad/gPoN/shopify-life-on-shopify
+  - 30s: opens and closes on the same maker; shows life after launch (orders, packing, delighted customer). Colored lamps in frame against teal shadows. End card: one line plus "Start for free".
