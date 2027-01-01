@@ -53,3 +53,5 @@ Ask for a paused video frame: motion blur on a moving hand, caught mid-word, lar
 ## Hygiene and realism
 Food businesses: no phones, cables or pens on work surfaces. Check each photo for things a real owner would never do.
 Lighting that passed: flat overhead LED, neutral color, plain working kitchen (refs/Image1_store.png).
+
+User verdict: the flat, plain day-in-the-life look reads as real. Moody cinema light and blurred foregrounds read as fake.
