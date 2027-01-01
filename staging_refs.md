@@ -1,0 +1,10 @@
+# Ads to study for staging
+- https://www.ispot.tv/ad/SSCm/google-gemini-look-what-you-can-do
+- https://www.ispot.tv/ad/SSMH/google-gemini-look-what-you-can-do-inflatable
+- https://www.ispot.tv/ad/SSTc/google-gemini-ice-fishing
+
+## Staging notes (from video frames; audio not reviewed)
+- Each person is in the middle of a physical task or problem; the phone handles something else.
+- Ice fishing (15s): still wide shot, waist-up shot, phone close-up, wide shot with tagline.
+- Inflatable (15s): low close shot with big objects in front of him, pull back to show the whole snowman, phone close-up, wide with tagline.
+- One big readable shape per scene (hut, snowman, sheet), with space around it.
