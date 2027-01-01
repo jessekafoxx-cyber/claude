@@ -23,3 +23,17 @@
 
 - https://www.ispot.tv/ad/SLPO/verizon-business-small-business-days-pattys-diner-commentator
   - 30s: a sports commentator in a booth calls the rush in a packed diner like a game; offer listed on screen as a short stacked checklist.
+
+## Goal
+Ads for free websites for all businesses, staged like these commercials but looking real. Realism comes first, angle play second.
+
+## Realism recipe (from still frames)
+- Caught mid-action, mid-word. Imperfect face, not posing.
+- Plain daylight or the room's own lights. No added glow.
+- Worn, layered work clothes. Visible skin texture, sweat or red nose.
+- A real place with clutter, and something partly blocking the foreground.
+- Other people busy with their own tasks, some with backs to the camera.
+- A physical problem that fits the trade.
+- Keep the phone-photo look, not the commercials' color grade or blurred background.
+- Text and end card are added in editing.
+- Invented people are characters, not customers: no testimonial claims or "owner of" name captions.
