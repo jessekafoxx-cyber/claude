@@ -11,3 +11,6 @@
 
 - https://www.ispot.tv/ad/SkEG/jpmorgan-chase-sapphire-reserve-remarkably-rewarding-italy
   - 30s montage: wide place shots, people framed in doorways and windows, foreground objects, repeated close-ups of the card on a surface.
+
+- https://www.ispot.tv/ad/SVfS/jpmorgan-chase-ink-business-cash-back-story-community-gardens
+  - 15s business story: real owners named on screen, work shown step by step (rooftop, supply warehouse, install), result seen from above at night.
