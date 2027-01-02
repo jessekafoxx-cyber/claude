@@ -10,7 +10,7 @@ TAIL = (" Nobody looks at or poses for the camera. Faces partly in shadow or tur
 OWNER = "The owner is a stocky man around 40 with a shaved head and short reddish beard in a worn navy fleece and jeans. "
 SHOTS = {
  1: OWNER + "Low hard morning sun behind the crew, lens flare, cool shadows. At a muddy new-house job site he stands with three mismatched crew members around plans spread on a tailgate, all mid-conversation, a wrapped roll of landscape fabric large and blurred in the foreground.",
- 2: "Bright overcast garden job. Three landscapers of different ages and builds in dusty caps and dark work layers heave a heavy stone fountain bowl onto its pedestal, heads down, faces half hidden by cap brims, seen from low and to the side, shrubs blurred in front.",
+ 2: "Bright overcast day in the backyard of an ordinary lived-in suburban family home: the house with siding, back door, windows and a small deck fills the background, a wooden fence and a garden hose beside it. Three landscapers of different ages and builds in dusty caps and dark work layers heave a heavy stone fountain bowl onto its pedestal on the torn-up lawn, heads down, faces half hidden by cap brims, seen from low and to the side, a wheelbarrow blurred in front. No greenhouse.",
  3: OWNER + "Warm night celebration on a patio with strings of small bulbs. Close side view of him mid-toast, glass raised, mouth open talking to someone off frame, a dark blurred shoulder filling one edge, guests soft and glowing behind, grainy low light.",
 }
 kit["OUT"].mkdir(exist_ok=True)
